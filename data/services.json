@@ -1,0 +1,46 @@
+[
+  {
+    "id": "home-cleaning",
+    "name_ar": "تنظيف المنازل",
+    "name_en": "Home Cleaning",
+    "description_ar": "تنظيف للمساحات المنزلية وفق نطاق الخدمة المعتمد.",
+    "description_en": "Cleaning for residential spaces according to the approved service scope.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "sofa-cleaning",
+    "name_ar": "تنظيف الكنب",
+    "name_en": "Sofa Cleaning",
+    "description_ar": "عناية بالكنب والمقاعد والأقمشة.",
+    "description_en": "Care for sofas, seats and upholstery.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "carpet-cleaning",
+    "name_ar": "تنظيف السجاد",
+    "name_en": "Carpet Cleaning",
+    "description_ar": "تنظيف السجاد وفق النوع والأبعاد.",
+    "description_en": "Carpet cleaning based on type and dimensions.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "deep-cleaning",
+    "name_ar": "التنظيف العميق",
+    "name_en": "Deep Cleaning",
+    "description_ar": "تنظيف تفصيلي للمناطق التي تحتاج إلى عناية إضافية.",
+    "description_en": "Detailed cleaning for areas that need extra care.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  }
+]
