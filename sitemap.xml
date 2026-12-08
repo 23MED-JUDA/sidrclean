@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- SITE_BASE_URL = https://sidrclean.vercel.app — replace it in all five <loc> values when the final domain is set. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Add absolute page URLs after the official SIDRCLEAN domain is confirmed. -->
+  <url><loc>https://sidrclean.vercel.app/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/services.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/about.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/booking.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/contact.html</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>

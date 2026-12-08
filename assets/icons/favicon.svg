@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="SIDRCLEAN">
+  <rect width="48" height="48" rx="11" fill="#e9f6fd"/>
+  <g fill="none" stroke="#1b83c4" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9.5 23 24 10.5 38.5 23v15H9.5Z"/>
+    <path d="M19 38V27.5h10V38"/>
+  </g>
+</svg>

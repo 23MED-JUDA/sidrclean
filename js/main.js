@@ -1,4 +1,29 @@
 document.addEventListener("DOMContentLoaded", () => {
+  /* ---------- WhatsApp links (number lives in js/config.js) ---------- */
+  const waNumber = String(window.SIDRCLEAN_WHATSAPP_NUMBER || "").replace(/\D/g, "");
+  const waText = () => document.documentElement.lang === "en"
+    ? "Hello SIDRCLEAN, I would like to ask about your cleaning services."
+    : "مرحبًا SIDRCLEAN، أرغب في الاستفسار عن خدمات التنظيف.";
+
+  const hydrateWhatsApp = () => {
+    if (!waNumber) return;
+    const url = `https://wa.me/${waNumber}?text=${encodeURIComponent(waText())}`;
+    document.querySelectorAll("[data-whatsapp]").forEach(link => {
+      link.setAttribute("href", url);
+      link.setAttribute("target", "_blank");
+      link.setAttribute("rel", "noopener noreferrer");
+      link.setAttribute("aria-label", document.documentElement.lang === "en"
+        ? `Contact SIDRCLEAN on WhatsApp: +${waNumber}`
+        : `تواصل مع SIDRCLEAN على واتساب: +${waNumber}`);
+    });
+    document.querySelectorAll("[data-whatsapp-number]").forEach(el => {
+      el.textContent = `+${waNumber}`;
+    });
+  };
+  hydrateWhatsApp();
+  document.querySelectorAll(".lang-switch").forEach(btn => btn.addEventListener("click", () => setTimeout(hydrateWhatsApp, 0)));
+
+  /* ---------- Mobile navigation ---------- */
   const menuButton = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".main-nav");
   if (menuButton && nav) {
@@ -68,6 +93,15 @@ document.addEventListener("DOMContentLoaded", () => {
   if (date) {
     const today = new Date();
     date.min = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split("T")[0];
+  }
+
+  /* ---------- Back to top: only visible once there is something to go back to ---------- */
+  const backToTop = document.querySelector(".back-to-top");
+  if (backToTop) {
+    const toggle = () => backToTop.classList.toggle("is-visible", window.scrollY > 500);
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+    window.addEventListener("scroll", toggle, { passive: true });
+    toggle();
   }
 
   const revealItems = document.querySelectorAll(".reveal");

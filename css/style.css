@@ -17,3 +17,60 @@
 @media(max-width:760px){.container{width:min(100% - 36px,600px)}.announcement{font-size:10px}.nav-wrap{height:70px}.menu-toggle{display:flex;order:3}.nav-actions{margin-inline-start:auto}.nav-actions .btn{display:none}.main-nav{position:fixed;z-index:70;top:0;right:0;bottom:0;width:min(84vw,340px);height:100dvh;margin:0;padding:92px 25px 28px;display:flex;align-items:stretch;flex-direction:column;gap:7px;background:rgba(255,255,255,.98);box-shadow:-20px 0 60px rgba(12,48,73,.12);transform:translateX(110%);visibility:hidden;transition:transform .28s ease,visibility .28s}.main-nav.open{transform:translateX(0);visibility:visible}html[dir="ltr"] .main-nav{right:auto;left:0;transform:translateX(-110%)}html[dir="ltr"] .main-nav.open{transform:translateX(0)}.main-nav>a{padding:13px 12px;border-radius:12px;font-size:15px}.main-nav>a:hover,.main-nav>a.active{background:#eef8fd}.main-nav .drawer-booking{display:flex;justify-content:center;margin-top:12px;background:#2389c9;color:#fff}.nav-close{position:absolute;top:22px;right:22px;width:42px;height:42px;display:grid;place-items:center;border:1px solid #e2edf4;border-radius:13px;background:#f5fafc;color:#24445c;font-size:26px;line-height:1;cursor:pointer}html[dir="ltr"] .nav-close{right:auto;left:22px}.nav-overlay{z-index:65}.menu-toggle[aria-expanded="true"] span:first-child{transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded="true"] span:last-child{transform:translateY(-7px) rotate(-45deg)}.hero-grid{grid-template-columns:1fr;gap:35px;padding-block:58px 82px}.hero-copy{max-width:none}.hero h1{font-size:clamp(40px,10vw,58px)}.lead{font-size:15px}.hero-actions{gap:18px;margin-top:24px}.hero-proof{margin-top:25px}.hero-visual{width:min(100%,520px);margin-inline:auto}.hero-image-frame{height:clamp(260px,70vw,390px);border-width:6px;border-radius:25px 25px 75px 25px}.floating-card{right:0;bottom:25px;padding:10px 13px}.floating-label{top:15px;left:0;font-size:10px}html[dir="ltr"] .floating-label{left:auto;right:0}.hero-bottom-wave{height:42px}.promise-grid{grid-template-columns:1fr 1fr;gap:15px;padding-block:20px}.promise-intro{grid-column:1/-1}.promise-item{font-size:11px}.section{padding-block:68px}.section-heading{align-items:flex-start;flex-direction:column;gap:14px;margin-bottom:28px}.section-heading h2,.feature-copy h2{font-size:34px}.heading-description{font-size:13px}.service-grid{grid-template-columns:1fr;gap:16px}.service-image{height:230px}.service-info{padding:17px}.services-footer{align-items:flex-start;flex-direction:column}.feature-section{padding-block:65px}.feature-grid{grid-template-columns:1fr;gap:32px}.feature-image>img{height:300px}.feature-copy>p{font-size:14px}.steps-grid{grid-template-columns:1fr 1fr;gap:12px}.step{padding:20px 12px}.step h3{font-size:14px}.step p{font-size:11px}.cta-section{padding-block:45px}.cta-inner{align-items:flex-start;flex-direction:column}.cta-inner h2{font-size:28px}.page-hero{padding:55px 0 48px}.page-hero h1{font-size:36px}.page-hero p{font-size:13px}.service-detail{grid-template-columns:1fr;gap:20px;padding:16px;border-radius:21px}.service-detail.reverse img{order:0}.service-detail>img{height:230px}.service-detail h2{font-size:24px}.contact-grid{grid-template-columns:1fr}.contact-card{padding:25px}.booking-layout{grid-template-columns:1fr}.booking-form{padding:22px 17px}.booking-aside{position:static;order:-1;padding:23px}.field-row{grid-template-columns:1fr;gap:0}.form-step h2{font-size:21px}.form-actions{flex-wrap:wrap}.form-actions .btn{flex:1}.footer-grid{grid-template-columns:1fr 1fr;gap:30px 20px}.footer-grid>div:first-child{grid-column:1/-1}.footer-grid>div:last-child{grid-column:auto}.footer-bottom{align-items:flex-start;flex-direction:column;justify-content:center;padding-block:17px;gap:4px}.site-footer{padding-top:45px}}
 @media(max-width:390px){.container{width:calc(100% - 28px)}.brand-word{font-size:20px}.brand-mark{width:32px;height:32px}.lang-switch{min-width:40px;height:40px}.hero h1{font-size:39px}.hero-actions{align-items:stretch;flex-direction:column}.hero-actions .btn{width:100%}.hero-actions .text-link{justify-content:center}.promise-grid{gap:12px}.promise-item{font-size:10px}.steps-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.booking-form{padding-inline:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* ==========================================================================
+   SIDRCLEAN fixes — WhatsApp contact, honest booking hand-off, mobile layout.
+   Appended last on purpose: these rules must win over the older responsive
+   blocks above without rewriting them.
+   ========================================================================== */
+.wa-icon{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+.wa-link{display:inline-flex;align-items:center;gap:7px;height:42px;padding:0 14px;border:1px solid #d6efdd;border-radius:13px;background:#f1fbf4;color:#1d8a4b;font-size:13px;font-weight:800;transition:background .2s,border-color .2s}
+.wa-link:hover{background:#e7f8ec;border-color:#bfe6cb}
+.wa-text-link{display:inline-flex;align-items:center;gap:7px}
+.wa-text-link .wa-icon{width:15px;height:15px}
+.wa-number{direction:ltr;unicode-bidi:isolate;font-family:var(--font-en);font-size:11px;letter-spacing:.02em;color:#8bd5f5}
+.contact-card .wa-number{display:block;margin-top:14px;color:#5d7e92;font-size:13px;font-weight:700}
+.wa-btn{gap:9px}
+.drawer-whatsapp{display:none}
+.wa-note{display:block;margin-top:22px;color:#8497a5;font-size:11px;line-height:1.8}
+.wa-fab{position:fixed;z-index:30;bottom:22px;left:22px;width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 12px 28px rgba(16,124,66,.32);transition:transform .2s,box-shadow .2s}
+.wa-fab:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(16,124,66,.36)}
+.wa-fab .wa-icon{width:29px;height:29px}
+.back-to-top{right:22px;left:auto;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.back-to-top.is-visible{opacity:1;pointer-events:auto}
+.form-alert.success strong{display:block;margin-bottom:3px}
+.form-alert.success span{display:block}
+.form-alert-link{display:inline-block;margin-top:10px;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+@media(max-width:760px){
+  /* .container already carries the page gutter; px-5 on top of it pushed
+     every section 20px further in than the hero. */
+  .container.px-5{padding-inline:0}
+  .wa-link{display:none}
+  .drawer-whatsapp{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:9px;padding:13px 12px;border-radius:12px;background:#f1fbf4;color:#1d8a4b;font-weight:800}
+  .wa-fab{bottom:16px;left:16px;width:54px;height:54px}
+  .back-to-top{bottom:16px;right:16px;left:auto;width:42px;height:42px}
+  /* keep the floating button off the footer text */
+  .footer-bottom{padding-bottom:82px}
+  .footer-grid>div:last-child{grid-column:1/-1}
+  .booking-aside{order:2}
+  .cta-decoration{display:none}
+  .hero-blob{inset:8% -2% -6% 2%}
+  .floating-card{bottom:20px;padding:9px 12px}
+  .floating-card strong{font-size:12px}
+  .floating-card small{font-size:10px}
+  .floating-label{font-size:9px;padding:8px 11px}
+  .main-nav{padding-bottom:max(28px,env(safe-area-inset-bottom))}
+  .steps-grid{grid-template-columns:1fr 1fr}
+  .step{padding:18px 10px}
+  .step-icon{width:44px;height:44px;font-size:20px}
+  .footer-bottom{padding-top:20px}
+}
+@media(max-width:390px){
+  /* the old block collapsed the process steps to one very tall column */
+  .steps-grid{grid-template-columns:1fr 1fr}
+  .step h3{font-size:13px}
+  .step p{font-size:10px}
+  .nav-wrap{gap:10px}
+  .nav-actions{gap:9px}
+}
