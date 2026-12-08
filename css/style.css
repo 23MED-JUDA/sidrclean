@@ -60,7 +60,19 @@
   .floating-card strong{font-size:12px}
   .floating-card small{font-size:10px}
   .floating-label{font-size:9px;padding:8px 11px}
-  .main-nav{padding-bottom:max(28px,env(safe-area-inset-bottom))}
+  .main-nav{padding-bottom:max(28px,env(safe-area-inset-bottom));overscroll-behavior:contain}
+  /* Fallback for the drawer when scripts do not run: without a backdrop filter
+     the header stops being the containing block for position:fixed children. */
+  .site-header{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}
+  /* arrows read oversized on a phone; .round-link keeps its 40px tap target */
+  .btn-arrow{font-size:15px}
+  .text-link span{font-size:15px}
+  .btn-hero{min-height:52px;padding-inline:22px}
+  .service-image-arrow{width:30px;height:30px;font-size:13px}
+  .round-link{font-size:15px}
+  .back-to-top{font-size:15px}
+  .step-icon{font-size:18px}
+  .floating-spark{font-size:20px}
   .steps-grid{grid-template-columns:1fr 1fr}
   .step{padding:18px 10px}
   .step-icon{width:44px;height:44px;font-size:20px}

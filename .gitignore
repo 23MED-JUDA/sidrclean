@@ -3,3 +3,5 @@ node_modules/
 npm-debug.log*
 changes.zip
 sidrclean-changes.txt
+sidrclean-changes*.txt
+changes.zip

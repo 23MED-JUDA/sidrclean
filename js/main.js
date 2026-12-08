@@ -54,12 +54,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const mobileQuery = window.matchMedia("(max-width: 760px)");
     const focusable = () => [closeButton, ...nav.querySelectorAll('a[href]:not([tabindex="-1"])')];
+    /* The drawer lives inside the sticky header. That header has a backdrop
+       filter, which makes it the containing block for position:fixed children
+       (Safari and Chrome), and its z-index creates a stacking context that
+       painted the drawer under the overlay, so taps on a link hit the overlay
+       and just closed the menu. On phones the drawer is moved to body level
+       while it is open: it then positions against the viewport and stacks
+       above both the overlay and the header. It is moved back on close. */
+    const navHome = nav.parentNode;
+    let navAnchor = nav.nextSibling;
     const setMenu = (open, restoreFocus = false) => {
       const active = Boolean(open && mobileQuery.matches);
+      if (active && nav.parentNode !== document.body) {
+        navAnchor = nav.nextSibling;
+        document.body.appendChild(nav);
+      } else if (!active && nav.parentNode === document.body && navHome) {
+        navHome.insertBefore(nav, navAnchor);
+      }
       nav.classList.toggle("open", active);
       overlay.classList.toggle("visible", active);
       document.body.classList.toggle("nav-open", active);
       document.body.style.overflow = active ? "hidden" : "";
+      document.documentElement.style.overflow = active ? "hidden" : "";
       menuButton.setAttribute("aria-expanded", String(active));
       menuButton.setAttribute("aria-label", active ? "إغلاق القائمة" : "فتح القائمة");
       overlay.setAttribute("aria-hidden", String(!active));
