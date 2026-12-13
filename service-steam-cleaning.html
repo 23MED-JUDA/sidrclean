@@ -1,0 +1,446 @@
+<!doctype html>
+<!-- ==========================================================================
+     SIDRCLEAN - Service page: التنظيف بالبخار
+     One service only: its description, its published price and a booking link.
+     Order on every service page: header, hero, price, tank steps where applicable, other
+     services, footer. The header and footer come from partials/.
+     Shared header and footer: partials/site-header.html and
+     partials/site-footer.html, assembled by build.js (run: node build.js).
+     Everything between the site-chrome markers is generated; edit the
+     partial, not the page.
+     ========================================================================== -->
+<html lang="ar" dir="rtl"
+  ><head>
+    <meta charset="utf-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    />
+    <title>التنظيف بالبخار | سدر كلين — SIDRCLEAN</title>
+    <meta
+      name="description"
+      content="تنظيف وتعقيم بالبخار للمفروشات والأسطح، لإزالة الدهون والبقع العميقة دون مواد قاسية."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Tajawal:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    /><link rel="stylesheet" href="css/tailwind.generated.css" />
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    /><!-- SEO / sharing. SITE_BASE_URL = https://sidrclean.vercel.app (change it in the canonical, og:url, og:image and twitter:image of each page) -->
+    <link
+      rel="canonical"
+      href="https://sidrclean.vercel.app/service-steam-cleaning.html"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SIDRCLEAN" />
+    <meta property="og:locale" content="ar_SA" />
+    <meta
+      property="og:title"
+      content="التنظيف بالبخار | سدر كلين — SIDRCLEAN"
+    />
+    <meta
+      property="og:description"
+      content="تنظيف وتعقيم بالبخار للمفروشات والأسطح، لإزالة الدهون والبقع العميقة دون مواد قاسية."
+    />
+    <meta
+      property="og:url"
+      content="https://sidrclean.vercel.app/service-steam-cleaning.html"
+    />
+    <meta
+      property="og:image"
+      content="https://sidrclean.vercel.app/assets/images/hero-cleaning.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="SIDRCLEAN — عناية احترافية بمنزلك" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="التنظيف بالبخار | سدر كلين — SIDRCLEAN"
+    />
+    <meta
+      name="twitter:description"
+      content="تنظيف وتعقيم بالبخار للمفروشات والأسطح، لإزالة الدهون والبقع العميقة دون مواد قاسية."
+    />
+    <meta
+      name="twitter:image"
+      content="https://sidrclean.vercel.app/assets/images/hero-cleaning.jpg"
+    />
+    <link rel="icon" href="assets/icons/favicon.ico" sizes="any" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link
+      rel="apple-touch-icon"
+      href="assets/icons/apple-touch-icon.png"
+    /> </head
+  ><body class="antialiased bg-slate-50 text-slate-900">
+    <!-- site-chrome:header:start -->
+<!-- ==========================================================================
+     SIDRCLEAN - site header (shared)
+     The announcement bar and the navigation live here and only here.
+     build.js copies this block into every page, between the two marker
+     comments that carry the words site-chrome, header, start and end.
+     Edit this file, then run:  node build.js
+     ========================================================================== -->
+<div class="announcement"
+  ><span class="announcement-spark"
+    ><svg
+      class="ico ico--solid"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        d="M12 2.2c.5 4.6 3.2 7.3 7.8 7.8-4.6.5-7.3 3.2-7.8 7.8-.5-4.6-3.2-7.3-7.8-7.8 4.6-.5 7.3-3.2 7.8-7.8Z"
+      /></svg></span
+  ><span data-i18n="announcement">سدر كلين — نظافة تليق بتفاصيل حياتك</span
+  ><span class="announcement-spark"
+    ><svg
+      class="ico ico--solid"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        d="M12 2.2c.5 4.6 3.2 7.3 7.8 7.8-4.6.5-7.3 3.2-7.8 7.8-.5-4.6-3.2-7.3-7.8-7.8 4.6-.5 7.3-3.2 7.8-7.8Z"
+      /></svg></span
+></div>
+
+<header class="site-header"
+  ><div class="container nav-wrap mx-auto w-full max-w-6xl px-5">
+    <a class="brand" href="index.html" aria-label="SIDRCLEAN الرئيسية"
+      ><img
+        class="brand-logo"
+        src="assets/logo-sidrclean.png"
+        alt="sidrclean"
+        width="1330"
+        height="268"
+    /></a>
+    <button
+      class="menu-toggle"
+      type="button"
+      aria-label="فتح القائمة"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+      ><span></span><span></span><span></span
+    ></button>
+    <nav class="main-nav" id="site-navigation" aria-label="التنقل الرئيسي"
+      ><a class="" href="index.html" data-i18n="navHome">الرئيسية</a
+      ><a class="" href="services.html" data-i18n="navServices">خدماتنا</a
+      ><a class="" href="about.html" data-i18n="navAbout">من نحن</a
+      ><a class="" href="contact.html" data-i18n="navContact">تواصل معنا</a
+      ><a class="drawer-booking" href="booking.html" data-i18n="bookNow"
+        >احجز الآن</a
+      ><a class="drawer-whatsapp" data-whatsapp href="#whatsapp"
+        ><svg
+          class="wa-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.6 0-3.17-.43-4.54-1.24l-.33-.19-3.12.82.83-3.04-.21-.34a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23s-3.69 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.39 1.01 2.56.12.16 1.72 2.72 4.19 3.71.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.22-.17-.47-.29Z"
+          /></svg
+        ><span data-i18n="whatsapp">واتساب</span></a
+      ></nav
+    >
+    <div class="nav-actions"
+      ><a class="wa-link" data-whatsapp href="#whatsapp"
+        ><svg
+          class="wa-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.6 0-3.17-.43-4.54-1.24l-.33-.19-3.12.82.83-3.04-.21-.34a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23s-3.69 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.39 1.01 2.56.12.16 1.72 2.72 4.19 3.71.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.22-.17-.47-.29Z"
+          /></svg
+        ><span data-i18n="whatsapp">واتساب</span></a
+      ><button class="lang-switch" type="button" aria-label="تغيير اللغة"
+        >EN</button
+      ><a
+        class="btn btn-primary btn-small"
+        href="booking.html"
+        data-i18n="bookNow"
+        >احجز الآن</a
+      ></div
+    >
+  </div></header
+>
+<!-- site-chrome:header:end -->
+    <main>
+      <!-- ===== SERVICE HEADER - name, one-line description, breadcrumb ===== -->
+      <section class="page-hero service-hero"
+        ><div class="container mx-auto w-full max-w-6xl px-5"
+          ><nav class="crumbs" aria-label="مسار الصفحة"
+            ><a href="services.html" data-i18n="navServices">خدماتنا</a
+            ><span aria-hidden="true">/</span
+            ><span data-i18n="serviceSteam" aria-current="page"
+              >التنظيف بالبخار</span
+            ></nav
+          ><span class="eyebrow" dir="ltr">03 / STEAM</span
+          ><h1 data-i18n="serviceSteam">التنظيف بالبخار</h1>
+          <p data-i18n="detailServiceSteam"
+            >تنظيف وتعقيم بالبخار للمفروشات والأسطح، لإزالة الدهون والبقع
+            العميقة دون مواد قاسية.</p
+          ></div
+        ></section
+      >
+
+      <!-- ===== PRICE - this service only, then the booking link ===== -->
+      <section class="section service-price-section"
+        ><div class="container mx-auto w-full max-w-6xl px-5"
+          ><div class="service-page-grid"
+            ><div class="service-page-media"
+              ><img
+                src="assets/images/service-carpet.jpg"
+                alt="مساحة منزلية نظيفة ومفروشات مرتبة"
+                loading="lazy"
+                width="1100"
+                height="825" /></div
+            ><div class="price-card"
+              ><h2 data-i18n="priceSectionTitle">السعر</h2>
+              <div class="price-row"
+                ><div class="price-copy"
+                  ><h3 data-i18n="serviceSteam">التنظيف بالبخار</h3></div
+                ><div class="price-tag price-tag--plain"
+                  ><small data-i18n="priceFromLabel">تبدأ من:</small
+                  ><b data-i18n="priceAfterInspection">بعد المعاينة</b></div
+                ></div
+              ><p class="price-card-note" data-i18n="freeVisit"
+                >الزيارة والمعاينة مجانًا قبل تحديد السعر.</p
+              >
+              <a
+                class="btn btn-primary"
+                href="booking.html?service=steam-cleaning"
+                data-i18n="bookService"
+                >احجز هذه الخدمة</a
+              ></div
+            ></div
+          ></div
+        ></section
+      >
+
+      <!-- ===== OTHER SERVICES - the rest of the set, one card each ===== -->
+      <section class="section other-services"
+        ><div class="container mx-auto w-full max-w-6xl px-5"
+          ><div class="section-heading"
+            ><div
+              ><span class="eyebrow" data-i18n="otherServicesEyebrow"
+                >خدمات أخرى</span
+              ><h2 data-i18n="otherServicesTitle"
+                >خدمات أخرى<br /><em>قد تحتاجها.</em></h2
+              ></div
+            ><a class="text-link" href="services.html"
+              ><span data-i18n="allServices">كل الخدمات</span
+              ><span class="text-link-arrow"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M7.5 16.5 16.5 7.5" />
+                  <path d="M9.5 7.5h7v7" /></svg></span></a></div
+          ><div class="service-nav-grid"
+            ><a class="service-nav-card" href="service-home-cleaning.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceHome"
+                  >تنظيف المنازل</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-sofa-cleaning.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceSofa"
+                  >تنظيف المجالس والكنب</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-pest-control.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="servicePest"
+                  >مكافحة الحشرات</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-tank-cleaning.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceTank"
+                  >تنظيف وتعقيم خزانات المياه</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-tank-insulation.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceInsulation"
+                  >عزل الخزانات</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-bird-control.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceBirds"
+                  >تركيب طارد الحمام</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-pool-cleaning.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="servicePool"
+                  >تنظيف حمامات السباحة</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a
+            ><a class="service-nav-card" href="service-contracts.html"
+              ><span class="service-nav-text"
+                ><span class="service-nav-name" data-i18n="serviceContracts"
+                  >عقود نظافة للمحلات والواجهات</span
+                ></span
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M7.5 16.5 16.5 7.5" />
+                <path d="M9.5 7.5h7v7" /></svg></a></div></div></section
+    ></main>
+    <!-- site-chrome:footer:start -->
+<!-- ==========================================================================
+     SIDRCLEAN - site footer (shared)
+     Footer columns, the back-to-top button and the floating WhatsApp button.
+     Copied into every page by build.js between the footer markers.
+     Edit this file, then run:  node build.js
+     ========================================================================== -->
+<footer class="site-footer"
+  ><div class="container footer-grid">
+    <div class="footer-brand"
+      ><a
+        class="brand brand-plate"
+        href="index.html"
+        aria-label="SIDRCLEAN الرئيسية"
+        ><img
+          class="brand-logo brand-logo--footer"
+          src="assets/logo-sidrclean.png"
+          alt="sidrclean"
+          width="1330"
+          height="268"
+      /></a
+      ><p data-i18n="footerText"
+        >نظافة تليق بتفاصيل حياتك — خدمات تنظيف للمنازل والشقق والفلل والمجالس
+        والكنب والسجاد في الدمام.</p
+      ></div
+    >
+    <div
+      ><h4 data-i18n="footerLinks">روابط سريعة</h4
+      ><a href="index.html" data-i18n="navHome">الرئيسية</a
+      ><a href="services.html" data-i18n="navServices">خدماتنا</a
+      ><a href="about.html" data-i18n="navAbout">من نحن</a></div
+    >
+    <div
+      ><h4 data-i18n="footerServices">خدماتنا</h4
+      ><a href="service-home-cleaning.html" data-i18n="serviceHome"
+        >تنظيف المنازل</a
+      ><a href="service-sofa-cleaning.html" data-i18n="serviceSofa"
+        >تنظيف المجالس والكنب</a
+      ><a href="service-tank-cleaning.html" data-i18n="serviceTank"
+        >تنظيف وتعقيم الخزانات</a
+      ></div
+    >
+    <div
+      ><h4 data-i18n="footerContact">تواصل معنا</h4
+      ><a href="booking.html" data-i18n="bookNow">احجز الآن</a
+      ><a class="wa-text-link" data-whatsapp href="#whatsapp"
+        ><svg
+          class="wa-icon"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path
+            d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.6 0-3.17-.43-4.54-1.24l-.33-.19-3.12.82.83-3.04-.21-.34a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23s-3.69 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.39 1.01 2.56.12.16 1.72 2.72 4.19 3.71.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.22-.17-.47-.29Z"
+          /></svg
+        ><span data-i18n="whatsapp">واتساب</span
+        ><span class="wa-number" data-whatsapp-number></span></a
+      ><span class="footer-hours" data-i18n="footerHours"
+        >السبت – الخميس 9:00 صباحًا – 9:00 مساءً · الجمعة 2:00 مساءً – 9:00
+        مساءً</span
+      ></div
+    > </div
+  ><div class="container footer-bottom"
+    ><span
+      >© <span id="year"></span> SIDRCLEAN.
+      <span data-i18n="rights">جميع الحقوق محفوظة.</span></span
+    ><span data-i18n="footerMade">صُمم لراحتك بعناية.</span></div
+  ></footer
+>
+<button class="back-to-top" type="button" aria-label="العودة للأعلى"
+  ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <path d="M12 18.5v-13" />
+    <path d="M6.5 11 12 5.5 17.5 11" /></svg
+></button>
+<a class="wa-fab" data-whatsapp href="#whatsapp"
+  ><svg
+    class="wa-icon"
+    viewBox="0 0 24 24"
+    aria-hidden="true"
+    focusable="false"
+  >
+    <path
+      d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.13c-1.6 0-3.17-.43-4.54-1.24l-.33-.19-3.12.82.83-3.04-.21-.34a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23s-3.69 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.25-.86.85-.86 2.06 0 1.22.89 2.39 1.01 2.56.12.16 1.72 2.72 4.19 3.71.58.25 1.04.4 1.4.51.59.19 1.12.16 1.55.1.47-.07 1.47-.6 1.68-1.19.21-.58.21-1.08.14-1.19-.06-.11-.22-.17-.47-.29Z"
+    /></svg
+></a>
+<!-- site-chrome:footer:end -->
+    <script src="js/config.js"></script
+    ><script src="js/language.js"></script
+    ><script src="js/main.js"></script></body
+></html>

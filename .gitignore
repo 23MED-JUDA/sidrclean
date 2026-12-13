@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+changes.zip
+sidrclean-changes.txt
+sidrclean-changes*.txt
+changes.zip

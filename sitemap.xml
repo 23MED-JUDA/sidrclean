@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SITE_BASE_URL = https://sidrclean.vercel.app — replace it in every <loc> value when the final domain is set. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://sidrclean.vercel.app/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/services.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/about.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/booking.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/contact.html</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-home-cleaning.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-sofa-cleaning.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-steam-cleaning.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-pest-control.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-tank-cleaning.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-tank-insulation.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-bird-control.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-pool-cleaning.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://sidrclean.vercel.app/service-contracts.html</loc><lastmod>2026-12-12</lastmod></url>
+</urlset>

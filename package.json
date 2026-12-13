@@ -1,0 +1,14 @@
+{
+  "name": "sidrclean-website",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./src/tailwind.css -o ./css/tailwind.generated.css --minify",
+    "build:pages": "node build.js",
+    "check:pages": "node build.js --check"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

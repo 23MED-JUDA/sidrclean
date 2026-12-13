@@ -1,0 +1,101 @@
+[
+  {
+    "id": "home-cleaning",
+    "name_ar": "تنظيف المنازل",
+    "name_en": "Home Cleaning",
+    "description_ar": "تنظيف شامل للأرضيات والغرف والمطبخ والحمامات، مع ترتيب المساحات بعد الانتهاء.",
+    "description_en": "Full cleaning of floors, rooms, kitchen and bathrooms, with the spaces tidied when we finish.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "sofa-cleaning",
+    "name_ar": "تنظيف المجالس والكنب",
+    "name_en": "Majlis and Sofa Cleaning",
+    "description_ar": "غسيل الكنب والمجالس بالطريقة المناسبة لكل نوع قماش، مع شفط الغبار من الأعماق وإزالة البقع والروائح.",
+    "description_en": "Sofas and majlis seating washed the right way for each fabric, with dust drawn out from deep in the cushions and stains and odours removed.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "steam-cleaning",
+    "name_ar": "التنظيف بالبخار",
+    "name_en": "Steam Cleaning",
+    "description_ar": "تنظيف وتعقيم بالبخار للمفروشات والأسطح، لإزالة الدهون والبقع العميقة دون مواد قاسية.",
+    "description_en": "Steam cleaning and sanitising for furnishings and surfaces, lifting grease and deep stains without harsh chemicals.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "pest-control",
+    "name_ar": "مكافحة الحشرات",
+    "name_en": "Pest Control",
+    "description_ar": "معالجة ورشّ للفلل والشقق والمحلات بمواد مرخّصة، مع متابعة النتيجة بعد التنفيذ.",
+    "description_en": "Treatment and spraying for villas, apartments and shops with licensed materials, with the result followed up after the work.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "tank-cleaning",
+    "name_ar": "تنظيف وتعقيم خزانات المياه",
+    "name_en": "Water Tank Cleaning and Sanitising",
+    "description_ar": "نفرّغ الخزانات الموجودة على الأسطح والأرضيات، ونزيل الرواسب منها، ونغسل جدرانها، ثم نعقّمها ونشطفها قبل إعادة تعبئتها.",
+    "description_en": "We empty tanks on rooftops and floors, remove the sediment, wash the walls, then sanitise and rinse them before refilling.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "tank-insulation",
+    "name_ar": "عزل الخزانات",
+    "name_en": "Tank Insulation",
+    "description_ar": "عزل الخزان من الداخل لحفظ المياه ومنع التسريب وتكوّن الطحالب.",
+    "description_en": "Insulating the tank from the inside to keep water in, prevent leaks and stop algae forming.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "bird-control",
+    "name_ar": "تركيب طارد الحمام",
+    "name_en": "Pigeon Deterrent Installation",
+    "description_ar": "تركيب شبك طارد للحمام على الأسطح والنوافذ والفتحات، لحماية المكان من التجمّع والتلوث.",
+    "description_en": "Fitting pigeon netting on roofs, windows and openings to protect the place from birds gathering and contamination.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "pool-cleaning",
+    "name_ar": "تنظيف حمامات السباحة",
+    "name_en": "Swimming Pool Cleaning",
+    "description_ar": "تنظيف وتعقيم المسابح، وتنظيف الجدران والقاع، وضبط مستوى المياه.",
+    "description_en": "Cleaning and sanitising pools, cleaning the walls and floor, and balancing the water level.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  },
+  {
+    "id": "contracts",
+    "name_ar": "عقود نظافة للمحلات والواجهات",
+    "name_en": "Cleaning Contracts for Shops and Facades",
+    "description_ar": "عقود شهرية وسنوية للمحلات، وتنظيف واجهات المحلات بشكل دوري.",
+    "description_en": "Monthly and annual contracts for shops, with shop facades cleaned on a regular schedule.",
+    "price": null,
+    "currency": "SAR",
+    "pricing_unit": null,
+    "active": true
+  }
+]
