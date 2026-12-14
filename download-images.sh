@@ -24,6 +24,7 @@ download_image "service-home.jpg" "https://images.unsplash.com/photo-16002104924
 download_image "service-sofa.jpg" "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1100&q=85"
 download_image "service-carpet.jpg" "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85"
 download_image "feature-home.jpg" "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=88"
+download_image "detail-home.jpg" "https://images.unsplash.com/photo-1581578731912-7d5f4f4a5a3a?auto=format&fit=crop&w=1100&q=85"
 
 echo
  echo "تم تنزيل الصور في assets/images بنجاح."

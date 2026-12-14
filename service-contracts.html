@@ -121,6 +121,7 @@
         alt="sidrclean"
         width="1330"
         height="268"
+        decoding="async"
     /></a>
     <button
       class="menu-toggle"
@@ -265,6 +266,23 @@
             ></div
           ></div
         ></section
+      >
+
+      <!-- ===== CUSTOMER REVIEWS - filled from data/reviews.json by js/reviews.js.
+           The section stays hidden while that file is empty, so the page shows
+           nothing at all until a real review has been added. ===== -->
+      <section class="section reviews-section" data-reviews-section hidden
+        ><div class="container mx-auto w-full max-w-6xl px-5"
+          ><div class="section-heading centered"
+            ><span class="eyebrow" data-i18n="reviewsEyebrow"
+              >آراء العملاء</span
+            ><h2 data-i18n="reviewsTitle">كلام <em>من عملائنا.</em></h2>
+            <p data-i18n="reviewsIntro"
+              >آراء وصلتنا من عملاء بعد تنفيذ الخدمة، مكتوبة كما أرسلوها.</p
+            ></div
+          ><div class="reviews-grid" data-reviews-list></div
+          ><nav class="pager" data-pager hidden></nav
+        ></div></section
       >
 
       <!-- ===== OTHER SERVICES - the rest of the set, one card each ===== -->
@@ -414,6 +432,8 @@
           alt="sidrclean"
           width="1330"
           height="268"
+          loading="lazy"
+          decoding="async"
       /></a
       ><p data-i18n="footerText"
         >نظافة تليق بتفاصيل حياتك — خدمات تنظيف للمنازل والشقق والفلل والمجالس
@@ -482,5 +502,8 @@
 <!-- site-chrome:footer:end -->
     <script src="js/config.js"></script
     ><script src="js/language.js"></script
-    ><script src="js/main.js"></script></body
+    ><script src="js/images.js"></script
+    ><script src="js/main.js"></script
+    ><script src="js/pagination.js"></script
+    ><script src="js/reviews.js"></script></body
 ></html>

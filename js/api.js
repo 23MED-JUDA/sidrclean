@@ -62,17 +62,8 @@ const SIDRCLEAN_API = {
   /* Opens the WhatsApp conversation in a new tab. Returns false when the
      browser blocks the popup, so the page can offer a plain link instead. */
   openWhatsApp(url) {
-    /* "noopener" makes window.open() always return null, which would report a
-       successful open as blocked. Open normally, then drop the opener link. */
-    let win = null;
-    try {
-      win = window.open(url, "_blank");
-    } catch (error) {
-      win = null;
-    }
-    if (!win) return false;
-    try { win.opener = null; } catch (error) { /* cross-origin: nothing to clear */ }
-    return true;
+    const win = window.open(url, "_blank", "noopener,noreferrer");
+    return Boolean(win);
   },
 
   /* Generic message used by the header, footer and contact-page links. */

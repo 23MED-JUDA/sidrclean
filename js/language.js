@@ -273,6 +273,10 @@
       otherServicesTitle: "Other services<br><em>you may need.</em>",
       priceFromLabel: "Starts from:",
       priceAfterInspection: "After inspection",
+      reviewsEyebrow: "CUSTOMER REVIEWS",
+      reviewsTitle: "What <em>our customers say.</em>",
+      reviewsIntro:
+        "Reviews we received from customers after the service, shown as they were written.",
       baBefore: "Before",
       baAfter: "After",
       baNote:

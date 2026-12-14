@@ -40,12 +40,6 @@ document.addEventListener("DOMContentLoaded", () => {
   function showStep(index) {
     current = index;
     steps.forEach((step, i) => step.classList.toggle("active", i === index));
-    document.querySelectorAll(".booking-steps li").forEach((item, i) => {
-      item.classList.toggle("is-active", i === index);
-      item.classList.toggle("is-done", i < index);
-      if (i === index) item.setAttribute("aria-current", "step");
-      else item.removeAttribute("aria-current");
-    });
     alertBox.textContent = "";
     alertBox.className = "form-alert";
     form.scrollIntoView({ behavior: "smooth", block: "start" });
