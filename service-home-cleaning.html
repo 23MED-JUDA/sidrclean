@@ -192,12 +192,40 @@
         ><div class="container mx-auto w-full max-w-6xl px-5"
           ><div class="service-page-grid"
             ><div class="service-page-media"
-              ><img
-                src="assets/images/service-home.jpg"
-                alt="مساحة منزلية نظيفة ومرتبة"
-                loading="lazy"
-                width="1100"
-                height="825" /></div
+              ><!-- ===== BEFORE / AFTER - this service's pair, from assets/images/before-after ===== -->
+              <div class="ba-pair"
+                ><div class="ba-frame"
+                  ><img
+                    src="assets/images/before-after/home-cleaning-before-560.webp"
+                    srcset="
+                      assets/images/before-after/home-cleaning-before-360.webp 360w,
+                      assets/images/before-after/home-cleaning-before-560.webp 560w
+                    "
+                    sizes="(max-width: 980px) 47vw, 262px"
+                    alt="غرفة معيشة قبل التنظيف: أرضية متسخة وأغراض مبعثرة"
+                    loading="lazy"
+                    decoding="async"
+                    width="560"
+                    height="1023"
+                  /><span class="ba-tag" data-i18n="baBefore">قبل</span></div
+                ><div class="ba-frame"
+                  ><img
+                    src="assets/images/before-after/home-cleaning-after-560.webp"
+                    srcset="
+                      assets/images/before-after/home-cleaning-after-360.webp 360w,
+                      assets/images/before-after/home-cleaning-after-560.webp 560w
+                    "
+                    sizes="(max-width: 980px) 47vw, 262px"
+                    alt="غرفة معيشة بعد التنظيف: أرضية نظيفة وترتيب كامل"
+                    loading="lazy"
+                    decoding="async"
+                    width="560"
+                    height="1023"
+                  /><span class="ba-tag ba-tag--after" data-i18n="baAfter">بعد</span></div
+                ></div
+              ><p class="ba-note" data-i18n="baNote"
+                >صور توضيحية تُظهر الفرق بين قبل التنظيف وبعده.</p
+              ></div
             ><div class="price-card"
               ><h2 data-i18n="priceSectionTitle">السعر</h2>
               <div class="price-row"

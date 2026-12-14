@@ -2137,7 +2137,7 @@ html[dir="ltr"] .feature-image-note {
 .other-services {
   padding-block: 70px 90px;
 }
-.service-page-media img {
+.service-page-media > img {
   width: 100%;
   height: 420px;
   object-fit: cover;
@@ -2157,6 +2157,59 @@ html[dir="ltr"] .feature-image-note {
   width: 54px;
   height: 54px;
 }
+/* ===== Before / after pair =====
+   One pair per service page, in the price section's media column. The files
+   live in assets/images/before-after/ as <service>-before|after-360|560.webp,
+   a 876:1600 portrait crop (560x1023 at the large size, 2x for a ~262px
+   column). Swap a photo by replacing the file of the same name and keeping
+   the portrait crop; the width and height attributes on the img are 560/1023. */
+.ba-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.ba-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #eef4f3;
+  box-shadow: 0 16px 40px rgba(15, 42, 61, 0.1);
+}
+.ba-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 560 / 1023;
+  object-fit: cover;
+}
+.ba-tag {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 30px 8px 10px;
+  background: linear-gradient(to top, rgba(9, 26, 33, 0.78), rgba(9, 26, 33, 0));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-align: center;
+}
+.ba-tag--after {
+  background: linear-gradient(
+    to top,
+    rgba(7, 99, 84, 0.9),
+    rgba(7, 99, 84, 0)
+  );
+}
+.ba-note {
+  margin: 12px 0 0;
+  color: #637570;
+  font-size: 12px;
+  line-height: 1.9;
+  text-align: center;
+}
+
 .service-page-grid--solo {
   grid-template-columns: 1fr;
 }
@@ -2301,7 +2354,7 @@ html[dir="ltr"] .feature-image-note {
     grid-template-columns: 1fr;
     gap: 26px;
   }
-  .service-page-media img,
+  .service-page-media > img,
   .media-placeholder {
     height: 300px;
   }
@@ -2322,7 +2375,7 @@ html[dir="ltr"] .feature-image-note {
   .price-card {
     padding: 22px 17px;
   }
-  .service-page-media img,
+  .service-page-media > img,
   .media-placeholder {
     height: 240px;
   }
@@ -2335,5 +2388,23 @@ html[dir="ltr"] .feature-image-note {
   }
   .service-page-grid .media-placeholder {
     height: 120px;
+  }
+}
+
+/* ===== Before / after pair on small screens ===== */
+@media (max-width: 760px) {
+  .ba-pair {
+    gap: 8px;
+  }
+  .ba-frame {
+    border-radius: 16px;
+  }
+  .ba-tag {
+    padding: 24px 6px 8px;
+    font-size: 11px;
+  }
+  .ba-note {
+    margin-top: 10px;
+    font-size: 11.5px;
   }
 }

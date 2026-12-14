@@ -273,6 +273,10 @@
       otherServicesTitle: "Other services<br><em>you may need.</em>",
       priceFromLabel: "Starts from:",
       priceAfterInspection: "After inspection",
+      baBefore: "Before",
+      baAfter: "After",
+      baNote:
+        "Illustrative photos showing the difference before and after cleaning.",
     },
   };
   // ===== Apply the selected language =====
